@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>Mindful — Your wellbeing, in perspective</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Mindful home">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span>mindful<span class="brand-period">.</span></span>
+    </a>
+    <div class="topbar-note"><span class="status-dot"></span> A little check-in, just for you</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR WELLBEING, IN PERSPECTIVE</p>
+        <h1>Make space for<br><em>how you feel.</em></h1>
+        <p class="intro-text">A few thoughtful questions can help you notice the rhythms of your everyday life. Take a moment for yourself.</p>
+        <div class="privacy-note">
+          <span class="lock-icon" aria-hidden="true">✳</span>
+          <span><strong>Your check-in stays yours.</strong><br>Answer honestly. There are no right or wrong responses.</span>
+        </div>
+      </div>
+      <div class="intro-art" aria-label="Abstract illustration of a calm sunset">
+        <div class="art-sun"></div>
+        <div class="art-hill art-hill-back"></div>
+        <div class="art-hill art-hill-front"></div>
+        <span class="art-caption">a moment to<br>come back to you</span>
+        <span class="art-spark spark-one">✳</span>
+        <span class="art-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="checkin-section" aria-labelledby="checkin-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A GENTLE CHECK-IN</p>
+          <h2 id="checkin-title">Tell us a little about your day-to-day.</h2>
+        </div>
+        <span class="time-estimate"><span aria-hidden="true">◷</span> About 2 minutes</span>
+      </div>
+
+      <form id="checkin-form">
+        <div class="form-grid">
+          <label class="field">
+            <span class="field-label">Your age</span>
+            <span class="input-wrap"><input name="age" type="number" min="10" max="100" step="1" value="21" required><span class="input-unit">years</span></span>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Gender</span>
+            <select name="gender" required>
+              <option value="Female">Female</option>
+              <option value="Male">Male</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Where are you based?</span>
+            <select name="country" required>
+              <option value="India">India</option>
+              <option value="USA">United States</option>
+              <option value="Canada">Canada</option>
+              <option value="Australia">Australia</option>
+              <option value="UK">United Kingdom</option>
+              <option value="Germany">Germany</option>
+              <option value="Mexico">Mexico</option>
+              <option value="Turkey">Turkey</option>
+              <option value="France">France</option>
+              <option value="Other">Somewhere else</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">What's your current study level?</span>
+            <select name="academic_level" required>
+              <option value="Undergraduate">Undergraduate</option>
+              <option value="Graduate">Graduate</option>
+              <option value="High School">High school</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Which platform do you use most?</span>
+            <select name="most_used_platform" required>
+              <option>Instagram</option>
+              <option>YouTube</option>
+              <option>TikTok</option>
+              <option>Facebook</option>
+              <option>LinkedIn</option>
+              <option>Snapchat</option>
+              <option>Twitter</option>
+              <option>WhatsApp</option>
+              <option>WeChat</option>
+              <option>LINE</option>
+              <option>KakaoTalk</option>
+              <option>VKontakte</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">What do you mostly use it for?</span>
+            <select name="purpose_of_use" required>
+              <option>Networking</option>
+              <option>Education</option>
+              <option>Entertainment</option>
+              <option>News</option>
+            </select>
+          </label>
+
+          <label class="field range-field">
+            <span class="field-topline">
+              <span class="field-label">Daily time on social media</span>
+              <span class="range-output"><span data-output="avg_daily_usage_hours">3</span> <small>hrs</small></span>
+            </span>
+            <input name="avg_daily_usage_hours" type="range" min="0" max="24" step="0.5" value="3" data-range required>
+            <span class="range-ends"><span>A little</span><span>A lot</span></span>
+          </label>
+
+          <label class="field">
+            <span class="field-label">About how many times do you unlock your phone?</span>
+            <span class="input-wrap"><input name="daily_unlocks" type="number" min="0" max="300" step="1" value="40" required><span class="input-unit">per day</span></span>
+          </label>
+
+          <label class="field range-field">
+            <span class="field-topline">
+              <span class="field-label">Hours spent studying</span>
+              <span class="range-output"><span data-output="study_hours">5</span> <small>hrs</small></span>
+            </span>
+            <input name="study_hours" type="range" min="0" max="24" step="0.5" value="5" data-range required>
+            <span class="range-ends"><span>None today</span><span>Most of the day</span></span>
+          </label>
+
+          <label class="field range-field">
+            <span class="field-topline">
+              <span class="field-label">Time for physical activity</span>
+              <span class="range-output"><span data-output="physical_activity_hours">1</span> <small>hrs</small></span>
+            </span>
+            <input name="physical_activity_hours" type="range" min="0" max="24" step="0.5" value="1" data-range required>
+            <span class="range-ends"><span>None today</span><span>Most of the day</span></span>
+          </label>
+
+          <label class="field range-field">
+            <span class="field-topline">
+              <span class="field-label">Sleep on an average night</span>
+              <span class="range-output"><span data-output="sleep_hours_per_night">7</span> <small>hrs</small></span>
+            </span>
+            <input name="sleep_hours_per_night" type="range" min="0" max="24" step="0.5" value="7" data-range required>
+            <span class="range-ends"><span>Not much</span><span>A full night's rest</span></span>
+          </label>
+
+          <label class="field">
+            <span class="field-label">How has your stress felt lately?</span>
+            <select name="stress_level" required>
+              <option value="Low">Low</option>
+              <option value="Medium">Medium</option>
+              <option value="High">High</option>
+              <option value="Very High">Very high</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-footer">
+          <p class="form-disclaimer">This reflection is not a diagnosis or a substitute for professional care.</p>
+          <button class="submit-button" type="submit">
+            <span>See my reflection</span>
+            <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+      </form>
+
+      <section class="result-card" id="result-card" aria-live="polite" hidden>
+        <div class="result-icon" aria-hidden="true">✳</div>
+        <div class="result-copy">
+          <p class="eyebrow">YOUR CHECK-IN</p>
+          <h2>Your estimated wellbeing score</h2>
+          <p class="result-description">A number can’t capture everything you’re experiencing. Use this as a gentle prompt for reflection, not a label.</p>
+        </div>
+        <div class="result-score"><span id="result-score">—</span><small>estimated score</small></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand-footer" href="#"><span class="brand-mark" aria-hidden="true">m</span><span>mindful<span class="brand-period">.</span></span></a>
+    <span>Be kind to yourself, today and every day.</span>
+  </footer>
+</body>
+</html>
