@@ -10,24 +10,18 @@ A FastAPI prediction API with a responsive HTML, CSS, and JavaScript check-in pa
    python -m pip install -r requirements.txt
    ```
 
-2. Start the API from the project directory:
+2. Start the app from the project directory:
 
    ```powershell
    python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
    ```
 
-3. In a second terminal, serve the frontend:
+3. Open <http://127.0.0.1:8000/>. The API documentation is at <http://127.0.0.1:8000/docs>.
 
-   ```powershell
-   python -m http.server 8765 --bind 127.0.0.1
-   ```
-
-4. Open <http://127.0.0.1:8765/>. The API documentation is at <http://127.0.0.1:8000/docs>.
-
-The frontend sends check-ins to the local API at `http://127.0.0.1:8000/predict`.
+The app serves the frontend and API from the same origin. On Render, use `pip install -r requirements.txt` as the build command and `uvicorn main:app --host 0.0.0.0 --port $PORT` as the start command.
 
 ## Model and data
 
-The API loads `Mental_health_Model.pkl` from the project directory. The training notebook expects the source CSV at `/content/Student Social Media And Mental Health Impact.csv`; that dataset is not included.
+The API loads `Mental_health_Model.pkl` from the project directory. The training notebook expects the source CSV at `/content/Student Social Media And Mental Health Impact.csv`; that dataset is not included. `.python-version` and the dependency pins keep the deployment runtime compatible with the serialized model.
 
 The score is an estimate from a machine-learning model and is not a clinical diagnosis.
