@@ -20,6 +20,14 @@ A FastAPI prediction API with a responsive HTML, CSS, and JavaScript check-in pa
 
 The app serves the frontend and API from the same origin. On Render, use `pip install -r requirements.txt` as the build command and `uvicorn main:app --host 0.0.0.0 --port $PORT` as the start command.
 
+## Live deployment
+
+- App: <https://mental-health-score-pvw6.onrender.com/>
+- API docs: <https://mental-health-score-pvw6.onrender.com/docs>
+- Prediction endpoint: <https://mental-health-score-pvw6.onrender.com/predict>
+
+The frontend uses the local API during local development and this Render service for deployed requests.
+
 ## Model and data
 
 The API loads `Mental_health_Model.pkl` from the project directory. The training notebook expects the source CSV at `/content/Student Social Media And Mental Health Impact.csv`; that dataset is not included. `.python-version` and the dependency pins keep the deployment runtime compatible with the serialized model.

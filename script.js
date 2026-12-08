@@ -4,11 +4,12 @@ const errorMessage = document.querySelector("#form-error");
 const resultCard = document.querySelector("#result-card");
 const resultScore = document.querySelector("#result-score");
 
-const isLocalStaticFrontend = ["localhost", "127.0.0.1"].includes(window.location.hostname)
-  && window.location.port !== "8000";
-const apiBase = window.location.protocol === "file:" || isLocalStaticFrontend
+const isLocalHost = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+const apiBase = window.location.protocol === "file:" || (isLocalHost && window.location.port !== "8000")
   ? "http://127.0.0.1:8000"
-  : window.location.origin;
+  : isLocalHost
+    ? window.location.origin
+    : "https://mental-health-score-pvw6.onrender.com";
 
 function formatHours(value) {
   return Number.isInteger(Number(value)) ? String(value) : Number(value).toFixed(1);
