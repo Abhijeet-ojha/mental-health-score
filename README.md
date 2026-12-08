@@ -22,7 +22,7 @@ The app serves the frontend and API from the same origin. On Render, use `pip in
 
 ## Live deployment
 
-- App: <https://mental-health-score-pvw6.onrender.com/>
+- Main site: <https://mental-health-score-1-0v4f.onrender.com/>
 - API docs: <https://mental-health-score-pvw6.onrender.com/docs>
 - Prediction endpoint: <https://mental-health-score-pvw6.onrender.com/predict>
 
